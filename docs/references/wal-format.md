@@ -1,3 +1,7 @@
+---
+permalink: /references/wal-format/
+---
+
 # WAL Binary Format
 
 The following mermaid packet diagrams explain the binary format to serialize log entries in the WAL to be used in the Raft log.
